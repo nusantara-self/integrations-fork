@@ -17,13 +17,13 @@ Built something useful? Contributions are welcome!
 
 ## Summary Statistics
 
-- **Total Vendors:** 204
-- **Total Analyzers:** 288
+- **Total Vendors:** 206
+- **Total Analyzers:** 293
 - **Total Responders:** 163
 - **Total Functions:** 7
 - **Total Notifiers:** 8
 - **Total External Integrations:** 12
-- **Total Integrations:** 478
+- **Total Integrations:** 483
 
 ## Vendors by Category
 
@@ -399,7 +399,7 @@ Built something useful? Contributions are welcome!
 
 **[IVRE](vendors/IVRE/overview.md)** (1 integrations)
 
-**[JAMFProtect](vendors/JAMFProtect/overview.md)** (3 integrations)
+**[JAMFProtect](vendors/JAMFProtect/overview.md)** (6 integrations)
 
 **[JIRA](vendors/JIRA/overview.md)** (1 integrations)
 
@@ -503,6 +503,8 @@ Built something useful? Contributions are welcome!
 
 **[Triage](vendors/Triage/overview.md)** (1 integrations)
 
+**[TweetFeed](vendors/TweetFeed/overview.md)** (1 integrations)
+
 **[UnshortenLink](vendors/UnshortenLink/overview.md)** (1 integrations)
 
 **[urlDNA.io](vendors/urlDNA.io/overview.md)** (2 integrations)
@@ -512,6 +514,8 @@ Built something useful? Contributions are welcome!
 **[Verifalia](vendors/Verifalia/overview.md)** (1 integrations)
 
 **[VMRay](vendors/VMRay/overview.md)** (1 integrations)
+
+**[VPNDetection](vendors/VPNDetection/overview.md)** (1 integrations)
 
 **[Vulners](vendors/Vulners/overview.md)** (2 integrations)
 
@@ -672,7 +676,7 @@ Built something useful? Contributions are welcome!
 - **[IPVoid](vendors/IPVoid/overview.md)** - *Uncategorized* - 1 analyzers
 - **[isMalicious](vendors/isMalicious/overview.md)** - *Uncategorized* - 1 analyzers
 - **[IVRE](vendors/IVRE/overview.md)** - *Uncategorized* - 1 analyzers
-- **[JAMFProtect](vendors/JAMFProtect/overview.md)** - *Uncategorized* - 2 responders, 1 functions
+- **[JAMFProtect](vendors/JAMFProtect/overview.md)** - *Uncategorized* - 3 analyzers, 2 responders, 1 functions
 - **[JIRA](vendors/JIRA/overview.md)** - *Uncategorized* - 1 functions
 - **[Joe Sandbox](vendors/JoeSandbox/overview.md)** - *Uncategorized* - 3 analyzers
 - **[Jupyter](vendors/Jupyter/overview.md)** - *Uncategorized* - 1 analyzers, 1 responders
@@ -767,6 +771,7 @@ Built something useful? Contributions are welcome!
 - **[TorBlutmagie](vendors/TorBlutmagie/overview.md)** - *Uncategorized* - 1 analyzers
 - **[TorProject](vendors/TorProject/overview.md)** - *Uncategorized* - 1 analyzers
 - **[Triage](vendors/Triage/overview.md)** - *Uncategorized* - 1 analyzers
+- **[TweetFeed](vendors/TweetFeed/overview.md)** - *Uncategorized* - 1 analyzers
 - **[UnshortenLink](vendors/UnshortenLink/overview.md)** - *Uncategorized* - 1 analyzers
 - **[urlDNA.io](vendors/urlDNA.io/overview.md)** - *Uncategorized* - 2 analyzers
 - **[URLhaus](vendors/URLhaus/overview.md)** - *Threat Intelligence* - 1 analyzers
@@ -778,6 +783,7 @@ Built something useful? Contributions are welcome!
 - **[VirusShare](vendors/Virusshare/overview.md)** - *Malware Analysis* - 1 analyzers
 - **[VirusTotal](vendors/VirusTotal/overview.md)** - *Malware Analysis* - 4 analyzers
 - **[VMRay](vendors/VMRay/overview.md)** - *Uncategorized* - 1 analyzers
+- **[VPNDetection](vendors/VPNDetection/overview.md)** - *Uncategorized* - 1 analyzers
 - **[Vulners](vendors/Vulners/overview.md)** - *Uncategorized* - 2 analyzers
 - **[Watcher](vendors/Watcher/overview.md)** - *Uncategorized* - 1 analyzers, 4 responders
 - **[Wazuh](vendors/Wazuh/overview.md)** - *SIEM & Analytics* - 1 responders

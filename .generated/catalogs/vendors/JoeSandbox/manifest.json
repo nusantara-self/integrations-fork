@@ -19,7 +19,7 @@
     "analyzers": [
       {
         "name": "JoeSandbox Url Analysis",
-        "version": "2.0",
+        "version": "2.1",
         "author": "CERT-BDF",
         "license": "AGPL-V3",
         "description": "Joe Sandbox URL analysis.",
@@ -34,7 +34,7 @@
       },
       {
         "name": "JoeSandbox File Analysis Noinet",
-        "version": "3.0",
+        "version": "3.1",
         "author": "CERT-BDF",
         "license": "AGPL-V3",
         "description": "Joe Sandbox file analysis without Internet access.",
@@ -49,7 +49,7 @@
       },
       {
         "name": "JoeSandbox File Analysis Inet",
-        "version": "3.0",
+        "version": "3.1",
         "author": "CERT-BDF",
         "license": "AGPL-V3",
         "description": "Joe Sandbox file analysis with Internet access.",
