@@ -51,22 +51,6 @@
   "integrations": {
     "analyzers": [
       {
-        "name": "Splunk Search Mail Email",
-        "version": "3.0",
-        "author": "Unit777, LetMeR00t",
-        "license": "AGPL-V3",
-        "description": "Execute a savedsearch on a Splunk instance with a mail/email as argument",
-        "dataTypes": [
-          "mail",
-          "email"
-        ],
-        "file": ".upstream/cortex/analyzers/Splunk/Splunk_Search_mail_email.json",
-        "url": "https://raw.githubusercontent.com/StrangeBeeCorp/integrations/refs/heads/main/.upstream/cortex/analyzers/Splunk/Splunk_Search_mail_email.json",
-        "github_url": "https://github.com/StrangeBeeCorp/integrations/blob/main/.upstream/cortex/analyzers/Splunk/Splunk_Search_mail_email.json",
-        "upstream_url": "https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/Splunk",
-        "integration_type": null
-      },
-      {
         "name": "Splunk Search IP",
         "version": "3.0",
         "author": "Unit777, LetMeR00t",
@@ -82,18 +66,18 @@
         "integration_type": null
       },
       {
-        "name": "Splunk Search Mail Subject",
+        "name": "Splunk Search Domain FQDN",
         "version": "3.0",
         "author": "Unit777, LetMeR00t",
         "license": "AGPL-V3",
-        "description": "Execute a savedsearch on a Splunk instance with a mail subject as argument",
+        "description": "Execute a savedsearch on a Splunk instance with a domain or a FQDN as argument",
         "dataTypes": [
-          "mail_subject",
-          "mail-subject"
+          "domain",
+          "fqdn"
         ],
-        "file": ".upstream/cortex/analyzers/Splunk/Splunk_Search_mail_subject.json",
-        "url": "https://raw.githubusercontent.com/StrangeBeeCorp/integrations/refs/heads/main/.upstream/cortex/analyzers/Splunk/Splunk_Search_mail_subject.json",
-        "github_url": "https://github.com/StrangeBeeCorp/integrations/blob/main/.upstream/cortex/analyzers/Splunk/Splunk_Search_mail_subject.json",
+        "file": ".upstream/cortex/analyzers/Splunk/Splunk_Search_domain_fqdn.json",
+        "url": "https://raw.githubusercontent.com/StrangeBeeCorp/integrations/refs/heads/main/.upstream/cortex/analyzers/Splunk/Splunk_Search_domain_fqdn.json",
+        "github_url": "https://github.com/StrangeBeeCorp/integrations/blob/main/.upstream/cortex/analyzers/Splunk/Splunk_Search_domain_fqdn.json",
         "upstream_url": "https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/Splunk",
         "integration_type": null
       },
@@ -130,33 +114,34 @@
         "integration_type": null
       },
       {
-        "name": "Splunk Search Other",
+        "name": "Splunk Search Mail Email",
         "version": "3.0",
         "author": "Unit777, LetMeR00t",
         "license": "AGPL-V3",
-        "description": "Execute a savedsearch on a Splunk instance with an unidentified data as argument",
+        "description": "Execute a savedsearch on a Splunk instance with a mail/email as argument",
         "dataTypes": [
-          "other"
+          "mail",
+          "email"
         ],
-        "file": ".upstream/cortex/analyzers/Splunk/Splunk_Search_other.json",
-        "url": "https://raw.githubusercontent.com/StrangeBeeCorp/integrations/refs/heads/main/.upstream/cortex/analyzers/Splunk/Splunk_Search_other.json",
-        "github_url": "https://github.com/StrangeBeeCorp/integrations/blob/main/.upstream/cortex/analyzers/Splunk/Splunk_Search_other.json",
+        "file": ".upstream/cortex/analyzers/Splunk/Splunk_Search_mail_email.json",
+        "url": "https://raw.githubusercontent.com/StrangeBeeCorp/integrations/refs/heads/main/.upstream/cortex/analyzers/Splunk/Splunk_Search_mail_email.json",
+        "github_url": "https://github.com/StrangeBeeCorp/integrations/blob/main/.upstream/cortex/analyzers/Splunk/Splunk_Search_mail_email.json",
         "upstream_url": "https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/Splunk",
         "integration_type": null
       },
       {
-        "name": "Splunk Search Domain FQDN",
+        "name": "Splunk Search Mail Subject",
         "version": "3.0",
         "author": "Unit777, LetMeR00t",
         "license": "AGPL-V3",
-        "description": "Execute a savedsearch on a Splunk instance with a domain or a FQDN as argument",
+        "description": "Execute a savedsearch on a Splunk instance with a mail subject as argument",
         "dataTypes": [
-          "domain",
-          "fqdn"
+          "mail_subject",
+          "mail-subject"
         ],
-        "file": ".upstream/cortex/analyzers/Splunk/Splunk_Search_domain_fqdn.json",
-        "url": "https://raw.githubusercontent.com/StrangeBeeCorp/integrations/refs/heads/main/.upstream/cortex/analyzers/Splunk/Splunk_Search_domain_fqdn.json",
-        "github_url": "https://github.com/StrangeBeeCorp/integrations/blob/main/.upstream/cortex/analyzers/Splunk/Splunk_Search_domain_fqdn.json",
+        "file": ".upstream/cortex/analyzers/Splunk/Splunk_Search_mail_subject.json",
+        "url": "https://raw.githubusercontent.com/StrangeBeeCorp/integrations/refs/heads/main/.upstream/cortex/analyzers/Splunk/Splunk_Search_mail_subject.json",
+        "github_url": "https://github.com/StrangeBeeCorp/integrations/blob/main/.upstream/cortex/analyzers/Splunk/Splunk_Search_mail_subject.json",
         "upstream_url": "https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/Splunk",
         "integration_type": null
       },
@@ -191,21 +176,6 @@
         "integration_type": null
       },
       {
-        "name": "Splunk Search Registry",
-        "version": "3.0",
-        "author": "Unit777, LetMeR00t",
-        "license": "AGPL-V3",
-        "description": "Execute a savedsearch on a Splunk instance with a registry data as argument",
-        "dataTypes": [
-          "registry"
-        ],
-        "file": ".upstream/cortex/analyzers/Splunk/Splunk_Search_registry.json",
-        "url": "https://raw.githubusercontent.com/StrangeBeeCorp/integrations/refs/heads/main/.upstream/cortex/analyzers/Splunk/Splunk_Search_registry.json",
-        "github_url": "https://github.com/StrangeBeeCorp/integrations/blob/main/.upstream/cortex/analyzers/Splunk/Splunk_Search_registry.json",
-        "upstream_url": "https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/Splunk",
-        "integration_type": null
-      },
-      {
         "name": "Splunk Search User",
         "version": "3.0",
         "author": "LetMeR00t",
@@ -217,6 +187,36 @@
         "file": ".upstream/cortex/analyzers/Splunk/Splunk_Search_user.json",
         "url": "https://raw.githubusercontent.com/StrangeBeeCorp/integrations/refs/heads/main/.upstream/cortex/analyzers/Splunk/Splunk_Search_user.json",
         "github_url": "https://github.com/StrangeBeeCorp/integrations/blob/main/.upstream/cortex/analyzers/Splunk/Splunk_Search_user.json",
+        "upstream_url": "https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/Splunk",
+        "integration_type": null
+      },
+      {
+        "name": "Splunk Search Other",
+        "version": "3.0",
+        "author": "Unit777, LetMeR00t",
+        "license": "AGPL-V3",
+        "description": "Execute a savedsearch on a Splunk instance with an unidentified data as argument",
+        "dataTypes": [
+          "other"
+        ],
+        "file": ".upstream/cortex/analyzers/Splunk/Splunk_Search_other.json",
+        "url": "https://raw.githubusercontent.com/StrangeBeeCorp/integrations/refs/heads/main/.upstream/cortex/analyzers/Splunk/Splunk_Search_other.json",
+        "github_url": "https://github.com/StrangeBeeCorp/integrations/blob/main/.upstream/cortex/analyzers/Splunk/Splunk_Search_other.json",
+        "upstream_url": "https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/Splunk",
+        "integration_type": null
+      },
+      {
+        "name": "Splunk Search Registry",
+        "version": "3.0",
+        "author": "Unit777, LetMeR00t",
+        "license": "AGPL-V3",
+        "description": "Execute a savedsearch on a Splunk instance with a registry data as argument",
+        "dataTypes": [
+          "registry"
+        ],
+        "file": ".upstream/cortex/analyzers/Splunk/Splunk_Search_registry.json",
+        "url": "https://raw.githubusercontent.com/StrangeBeeCorp/integrations/refs/heads/main/.upstream/cortex/analyzers/Splunk/Splunk_Search_registry.json",
+        "github_url": "https://github.com/StrangeBeeCorp/integrations/blob/main/.upstream/cortex/analyzers/Splunk/Splunk_Search_registry.json",
         "upstream_url": "https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/Splunk",
         "integration_type": null
       }
